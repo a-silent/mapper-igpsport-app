@@ -1,0 +1,31 @@
+Mapper for iGPSPORT — Terms of use
+
+Copyright © 2026 Andrii Tykhyi. All rights reserved.
+
+1. You may install and use this program free of charge, for personal or
+   commercial purposes, on any number of computers.
+
+2. You may share unmodified copies of the program, provided they are free
+   of charge and include these terms.
+
+3. You may not sell the program, distribute modified copies of it, or
+   present it as your own work. The source code of the program is not
+   published and is not licensed to you. Nothing in these terms limits
+   the rights you have in the third-party components listed under
+   "Third-party software", which stay under their own licenses.
+
+4. This is an unofficial tool. It is not made, endorsed or supported by
+   iGPSPORT. "iGPSPORT" and the device names are trademarks of their
+   owner and are used only to say which devices the program works with.
+   Device photos shown in the program belong to iGPSPORT.
+
+5. Maps are downloaded from the iGPSPORT website at your request. They
+   are not part of this program and belong to their owners.
+
+6. THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, INCLUDING LOSS OF DATA OR DAMAGE TO A DEVICE, ARISING FROM
+   THE USE OF THE PROGRAM. The program deletes and writes files on your
+   device: back the device up before you use it.
