@@ -1,11 +1,21 @@
 # Mapper for iGPSPORT
 
-An app for Mac and Windows that puts maps on iGPSPORT bike computers and keeps
-them up to date.
+An app for Mac, Windows and Linux that puts maps on iGPSPORT bike computers and
+keeps them up to date.
 
 It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
-**[Download for Mac and Windows](https://github.com/a-silent/mapper-igpsport-app/releases/latest)** · macOS 14 or newer, Apple Silicon and Intel · Windows 10 and 11, 64-bit · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+## Download
+
+Version 0.4.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.4.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+
+| System | File | Needs |
+| --- | --- | --- |
+| **Mac** | [Mapper-for-iGPSPORT-0.4.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.4.0/Mapper-for-iGPSPORT-0.4.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.4.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.4.0/Mapper-for-iGPSPORT-0.4.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-0.4.0-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.4.0/Mapper-for-iGPSPORT-0.4.0-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+
+How to install it on each system is described [below](#install).
 
 ![Mapper for iGPSPORT: puts maps on iGPSPORT bike computers and keeps them up to date](docs/media/social-preview.png)
 
@@ -35,7 +45,7 @@ The recording uses a made-up device; the install in it is acted out.
   back.
 - Cancel puts the device back the way it was.
 - Updates itself: it tells you when a new version is out and installs it in
-  one click.
+  one click. On Linux it tells you and opens the download page.
 
 ## Devices
 
@@ -52,8 +62,11 @@ tried it on a real device yet. Check the first map you install.
 
 ## Requirements
 
-- A Mac with macOS 14 or newer, Apple Silicon or Intel; or a PC with
-  Windows 10 or 11, 64-bit.
+- One of:
+  - a Mac with macOS 14 or newer, Apple Silicon or Intel;
+  - a PC with Windows 10 or 11, 64-bit;
+  - a PC with Linux, 64-bit Intel or AMD: Ubuntu 22.04, Debian 12, Fedora 36
+    or another distribution of that age or newer.
 - A USB cable that carries data, not only power.
 - An internet connection to download maps.
 
@@ -81,12 +94,30 @@ The app is signed and notarized by Apple, so it opens without warnings.
 
 To remove it, use **Settings → Apps → Installed apps**.
 
+### Linux
+
+1. Download `Mapper-for-iGPSPORT-…-Linux-x86_64.AppImage`. It is the whole
+   program in one file; nothing is installed.
+2. Allow it to run: in the file manager open the file's **Properties** and
+   tick **Executable as Program** (the wording differs between desktops), or
+   in a terminal run `chmod +x Mapper-for-iGPSPORT-*.AppImage`.
+3. Open the file.
+
+To remove it, delete the file. When a new version is out, Mapper tells you and
+opens the download page: download the new file and use it in place of the old
+one.
+
+The Linux version passes automatic checks on Ubuntu, Debian, Fedora, Arch and
+openSUSE, including a full install onto a practice disk, but it has not been
+tried with a real device yet. Check the first map you install.
+
 ## Use
 
 1. **Back up the device first.** Connect it, and copy everything on it to a
    folder on your computer. Mapper does not make a backup for you.
 2. Open Mapper and connect the device with the cable. On a Mac, the first
-   time macOS asks to let Mapper use a removable disk: allow it.
+   time macOS asks to let Mapper use a removable disk: allow it. On Linux, if
+   the device does not show up in Mapper, open it once in your file manager.
 3. Confirm the device model Mapper shows, or choose yours.
 4. Press **Add maps** and tick the countries you want, or press **Update**
    on a map that has a newer version. Mapper shows what will change and how

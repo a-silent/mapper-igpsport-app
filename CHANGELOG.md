@@ -3,6 +3,15 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.4.0 — 2026-12-03
+
+- Mapper for Linux: one AppImage file for 64-bit Intel and AMD computers,
+  nothing to install. It runs on Ubuntu 22.04, Debian 12, Fedora 36 and other
+  distributions of that age or newer. When a new version is out, it tells you
+  and opens the download page.
+- The Linux version has passed automatic checks, including a full install onto
+  a practice disk, but has not been tried with a real device yet.
+
 ## 0.3.0 — 2026-12-02
 
 - Mapper for Windows 10 and 11, with an installer. It updates itself the same
