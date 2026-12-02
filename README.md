@@ -6,7 +6,7 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 **[Download for Mac](https://github.com/a-silent/mapper-igpsport-app/releases/latest/download/Mapper-for-iGPSPORT.dmg)** · macOS 14 or newer, Apple Silicon and Intel · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
-![Mapper for iGPSPORT: the connected device and its maps](docs/media/screenshot.png)
+![Mapper for iGPSPORT: puts maps on iGPSPORT bike computers and keeps them up to date](docs/media/social-preview.png)
 
 ## Why
 
