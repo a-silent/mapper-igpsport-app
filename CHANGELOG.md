@@ -3,6 +3,48 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.2.0 — 2026-12-02
+
+- Install several maps in one go: tick them in **Add maps** and they are
+  installed one after another. To update several maps at once, tick the ones
+  marked "older".
+- You see how long it will take before you start, for each map and in total,
+  and how much time is left while it runs. The forecast gets better as Mapper
+  learns how fast your device is.
+- While one map is being written, the next one is already downloading.
+- If one map fails, the others are still installed, and a summary at the end
+  shows what happened to each.
+- Cancel undoes only the map being written; maps already installed stay.
+- The Mac stays awake until the install is done, so a long install is not cut
+  off by sleep.
+- Messages ("installed", "ejected", errors) are the app's own windows now,
+  in the same look as the rest of it, with the country's flag.
+- The screen shown while no device is connected now tells you what to do,
+  shows that Mapper is looking for the device, and has advice for when the
+  device does not show up.
+- Cancel and Esc now ask "Stop the install?" first, so a long install is not
+  lost to one stray key.
+- A download that fails because of the network is tried again by itself
+  before the map is given up.
+- You are told when an install stopped because the device was disconnected.
+- Errors say what happened in plain words, for example that the connection
+  was lost or that the disk of the computer is full.
+- The forecast in **Add maps** now matches the one in the install plan.
+- Fixed: an unusual error during an install could leave the progress window
+  open forever.
+- Fixed: the install plan could keep waiting forever after an odd reply from
+  the website or when the device was unplugged.
+- Archives left behind by an install that was cut short are removed the next
+  time Mapper starts.
+- Mapper opens at once. The start-up notice, the check for a new version and
+  the search for the device now come one after another, each on screen, and
+  the device model is asked before the maps are shown.
+- Reading a connected device takes a moment instead of many seconds.
+- While a connected device is got ready, one line says what is being done:
+  reading device info, checking map and routing files, finding out the model,
+  getting the map list. The maps appear once, complete, with their names.
+- The map list loads faster after the first run.
+
 ## 0.1.0 — 2026-12-02
 
 First version. For macOS 14 or newer, on both Apple Silicon and Intel Macs.

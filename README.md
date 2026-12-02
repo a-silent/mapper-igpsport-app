@@ -17,7 +17,7 @@ writes the files in a way the device reads correctly.
 
 ## How it looks
 
-![Connecting a device, choosing a map and installing it](docs/media/demo.gif)
+![Connecting a device, choosing two maps and installing them](docs/media/demo.gif)
 
 The recording uses a made-up device; the install in it is acted out.
 
@@ -28,6 +28,8 @@ The recording uses a made-up device; the install in it is acted out.
 - Lists the maps the iGPSPORT website offers for your model.
 - Tells you when a newer version of an installed map is available.
 - Installs, updates and deletes maps, and checks every file it writes.
+- Installs several maps in one go and tells you beforehand how long it will
+  take.
 - Keeps the previous version of a map when you update, so you can switch
   back.
 - Cancel puts the device back the way it was.
@@ -68,10 +70,12 @@ The app is signed and notarized by Apple, so it opens without warnings.
 2. Open Mapper and connect the device with the cable. The first time, macOS
    asks to let Mapper use a removable disk: allow it.
 3. Confirm the device model Mapper shows, or choose yours.
-4. Press **Add map** to pick a country, or **Update** on a map that has a
-   newer version. Mapper shows what will change before it starts.
+4. Press **Add maps** and tick the countries you want, or press **Update**
+   on a map that has a newer version. Mapper shows what will change and how
+   long it will take before it starts.
 5. Wait for the install to finish. Writing to the device is slow: about a
-   megabyte every three seconds.
+   megabyte every three seconds, so a large country takes close to an hour.
+   The Mac stays awake until it is done.
 6. Press **Safely eject** before you unplug the cable.
 
 ## Good to know
