@@ -3,6 +3,17 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.3.0 — 2026-12-02
+
+- Mapper for Windows 10 and 11, with an installer. It updates itself the same
+  way as on a Mac. The installer is not signed with a paid certificate, so
+  Windows asks before it runs: press **More info**, then **Run anyway**.
+- The files you download now carry the version in their names.
+- Fixed: **Check for Updates…** was missing from the application menu on a Mac.
+- Fixed: a map could be offered an update forever. The website sometimes
+  gives a map a later date although its files are the same; such a map is
+  now shown with the website's date and as up to date.
+
 ## 0.2.0 — 2026-12-02
 
 - Install several maps in one go: tick them in **Add maps** and they are
