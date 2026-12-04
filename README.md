@@ -1,5 +1,7 @@
 # Mapper for iGPSPORT
 
+![Mapper for iGPSPORT: puts maps on iGPSPORT bike computers and keeps them up to date](docs/media/social-preview.png)
+
 An app for Mac, Windows and Linux that puts maps on iGPSPORT bike computers and
 keeps them up to date.
 
@@ -7,17 +9,15 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.4.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.4.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.5.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.5.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.4.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.4.0/Mapper-for-iGPSPORT-0.4.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.4.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.4.0/Mapper-for-iGPSPORT-0.4.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-0.4.0-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.4.0/Mapper-for-iGPSPORT-0.4.0-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Mac** | [Mapper-for-iGPSPORT-0.5.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.5.0/Mapper-for-iGPSPORT-0.5.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.5.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.5.0/Mapper-for-iGPSPORT-0.5.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-0.5.0-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.5.0/Mapper-for-iGPSPORT-0.5.0-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
 
 How to install it on each system is described [below](#install).
-
-![Mapper for iGPSPORT: puts maps on iGPSPORT bike computers and keeps them up to date](docs/media/social-preview.png)
 
 ## Why
 
@@ -141,6 +141,38 @@ tried with a real device yet. Check the first map you install.
 In the app, open **About → Problems and feedback**. It opens a report form
 already filled in with your version, system and device model: describe what
 happened and send it.
+
+## Privacy
+
+When something goes wrong, Mapper sends a short error report to its author,
+so the problem can be found and fixed. This happens on its own, without
+asking. It holds:
+
+- what failed, the text of the error and where in the program it happened;
+- the version of Mapper, your operating system, its version and the kind of
+  processor;
+- the model, hardware and firmware version of the connected device, and
+  which kind of maps it uses;
+- the name of the map that was being installed and the step it stopped at;
+- the name and size of a map file on the device that could not be read.
+
+The window of an error also has the button **Send report and close**. Only
+if you press it, a full report is sent. On top of the above it holds:
+
+- Mapper's own install journal: which maps were installed and how it went,
+  and the last things Mapper noted about its own work;
+- the names and sizes of the folders and files on the device, its size and
+  how much room is free on it. Rides and routes are only counted, never
+  named.
+
+No report holds your name, the name of your computer, your user folder,
+the name you gave to the disk of the device, its serial number, or what is
+inside any file of yours. Mapper does not put your network address into a
+report.
+
+Reports are received and stored by [Sentry](https://sentry.io), an error
+reporting service, on servers in the United States. Nothing else is
+collected: no usage statistics, no advertising, no tracking.
 
 ## Terms
 

@@ -3,6 +3,30 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.5.0 — 2026-12-05
+
+- Mapper now sends a short anonymous error report to its author when
+  something goes wrong: what failed, the version, your system and the device
+  model. Nothing that tells who you are, and nothing of what is inside your
+  files.
+- The window of an error has a new button, **Send report and close**. It
+  sends a full report: also the install journal and the names and sizes of
+  the folders and files on the device. The window says what the report holds.
+  What exactly is sent is also listed under **Privacy** in the README.
+- A device that cannot be read, or an error Mapper did not expect, is now
+  explained in a window. Before, Mapper just kept waiting or did nothing.
+- Fixed: switching a map to another version again, after a switch that was
+  cut short (the cable pulled out), could delete a part of that map from the
+  device.
+- If writing a map fails half-way (the device is full, or it stops
+  answering and comes back), the version that was active is put back.
+  Before, the map was left without an active version.
+- Map files whose names end in capital letters (`.MAP`, `.RTD`) are now seen
+  on a Mac and on Linux too.
+- Fixed: no map could be installed on a BSC300 or BSC300T. Mapper stopped
+  with "The device has no iGPSPORT/Router folder", although the maps of these
+  devices come without routing data and need no such folder.
+
 ## 0.4.0 — 2026-12-03
 
 - Mapper for Linux: one AppImage file for 64-bit Intel and AMD computers,
