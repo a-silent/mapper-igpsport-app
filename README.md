@@ -9,13 +9,14 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.7.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.7.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.8.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.8.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.7.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.7.0/Mapper-for-iGPSPORT-0.7.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.7.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.7.0/Mapper-for-iGPSPORT-0.7.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.7.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Mac** | [Mapper-for-iGPSPORT-0.8.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/Mapper-for-iGPSPORT-0.8.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.8.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/Mapper-for-iGPSPORT-0.8.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/mapper-igpsport.flatpakref) | a system with Flatpak; 64-bit Intel or AMD |
 
 How to install it on each system is described [below](#install).
 
@@ -95,6 +96,23 @@ The app is signed and notarized by Apple, so it opens without warnings.
 To remove it, use **Settings → Apps → Installed apps**.
 
 ### Linux
+
+There are two ways to have Mapper on Linux. It is the same program; they
+differ in how it is installed and updated.
+
+**As a Flatpak**, installed and updated by the system:
+
+1. Download `mapper-igpsport.flatpakref` and open it. The software centre
+   (Discover, GNOME Software) offers to install Mapper. In a terminal the
+   same is
+   `flatpak install https://mapper-igpsport.asilent.dev/mapper-igpsport.flatpakref`.
+2. Open Mapper from the applications menu.
+
+New versions come with the other updates of the system. To remove Mapper,
+use the software centre. Inside the Flatpak Mapper does not keep the computer
+awake during an install yet: do not let it sleep until the install is done.
+
+**As one file** (AppImage), which updates itself:
 
 1. Download `Mapper-for-iGPSPORT-Linux-x86_64.AppImage`. It is the whole
    program in one file; nothing is installed.

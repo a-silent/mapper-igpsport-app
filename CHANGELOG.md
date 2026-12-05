@@ -3,6 +3,17 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.8.0 — 2026-12-06
+
+- Linux: Mapper can now be installed as a Flatpak. The system's software
+  centre (Discover, GNOME Software) installs it from the file
+  `mapper-igpsport.flatpakref` and then updates it together with the rest of
+  the system. The single-file version (AppImage) stays and keeps updating
+  itself. Inside the Flatpak Mapper does not keep the computer awake during
+  an install yet: do not let it sleep until the install is done.
+- Linux: **Eject** now also works on systems that have the disk service but
+  not its command line tool: Mapper asks the service directly.
+
 ## 0.7.0 — 2026-12-05
 
 - Linux: Mapper now updates itself. When a new version is out, the window
