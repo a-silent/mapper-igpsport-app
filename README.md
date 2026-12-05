@@ -9,13 +9,13 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.5.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.5.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.6.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.6.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.5.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.5.0/Mapper-for-iGPSPORT-0.5.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.5.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.5.0/Mapper-for-iGPSPORT-0.5.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-0.5.0-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.5.0/Mapper-for-iGPSPORT-0.5.0-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Mac** | [Mapper-for-iGPSPORT-0.6.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.6.0/Mapper-for-iGPSPORT-0.6.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.6.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.6.0/Mapper-for-iGPSPORT-0.6.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-0.6.0-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.6.0/Mapper-for-iGPSPORT-0.6.0-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
 
 How to install it on each system is described [below](#install).
 
@@ -132,7 +132,7 @@ tried with a real device yet. Check the first map you install.
 - Maps are downloaded from the iGPSPORT website and belong to their owners.
   Mapper does not contain or redistribute them.
 - If an install fails, the map gets a red mark and the reason is shown under
-  **Details**. Install it again, switch to a kept version, or delete it.
+  **Details**. Press **Retry**, switch to a kept version, or delete it.
 - Older versions kept on the device take space. Delete the ones you do not
   need with **Delete**.
 

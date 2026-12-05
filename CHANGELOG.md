@@ -3,6 +3,26 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.6.0 — 2026-12-05
+
+- While written files are read back and checked, Mapper now writes a small
+  file of its own to the device every half a minute and removes it at the
+  end. A BSC500 that was only read for several minutes disappeared from the
+  computer in the middle of the check; the write is there to prevent that.
+- The title of the window now shows the version, so a screenshot tells
+  which one it is.
+- Installing a map again is faster. Mapper first reads the files of that
+  version already on the device and compares them with the download; the
+  ones that are the same stay, and only the rest is written. After an
+  install that was cut short during the check, nothing has to be written a
+  second time.
+- A map whose install failed now says "Install failed" and has the button
+  **Retry**. Before, it was shown as "Update available", as if a new
+  version were out.
+- A report sent after the device has disappeared now still tells its model
+  and firmware, and the full report holds the list of files as it was the
+  last time the device was read. Before, such a report had neither.
+
 ## 0.5.0 — 2026-12-05
 
 - Mapper now sends a short anonymous error report to its author when
