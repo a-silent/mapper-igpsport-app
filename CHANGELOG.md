@@ -3,6 +3,21 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.7.0 — 2026-12-05
+
+- Linux: Mapper now updates itself. When a new version is out, the window
+  that says so has the button **Update**: Mapper downloads the new file,
+  checks its signature, puts it in place of the old one and starts it. If
+  anything fails, the file you have stays as it was. Where Mapper may not
+  change files, it says so and opens the download page.
+- Linux: the file is now named `Mapper-for-iGPSPORT-Linux-x86_64.AppImage`,
+  without the version, so that the name stays true after an update. The
+  version is in the title of the window.
+- Linux: the file starts when opened the usual way. Versions 0.5.0 and 0.6.0
+  could stop at once with "Security validation failure"; the tool that
+  packs the program was the cause, and its previous version is used again.
+  The build now also starts the file the way people do.
+
 ## 0.6.0 — 2026-12-05
 
 - While written files are read back and checked, Mapper now writes a small

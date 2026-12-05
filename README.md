@@ -9,13 +9,13 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.6.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.6.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.7.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.7.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.6.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.6.0/Mapper-for-iGPSPORT-0.6.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.6.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.6.0/Mapper-for-iGPSPORT-0.6.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-0.6.0-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.6.0/Mapper-for-iGPSPORT-0.6.0-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Mac** | [Mapper-for-iGPSPORT-0.7.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.7.0/Mapper-for-iGPSPORT-0.7.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.7.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.7.0/Mapper-for-iGPSPORT-0.7.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.7.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
 
 How to install it on each system is described [below](#install).
 
@@ -45,7 +45,7 @@ The recording uses a made-up device; the install in it is acted out.
   back.
 - Cancel puts the device back the way it was.
 - Updates itself: it tells you when a new version is out and installs it in
-  one click. On Linux it tells you and opens the download page.
+  one click.
 
 ## Devices
 
@@ -96,16 +96,18 @@ To remove it, use **Settings → Apps → Installed apps**.
 
 ### Linux
 
-1. Download `Mapper-for-iGPSPORT-…-Linux-x86_64.AppImage`. It is the whole
+1. Download `Mapper-for-iGPSPORT-Linux-x86_64.AppImage`. It is the whole
    program in one file; nothing is installed.
 2. Allow it to run: in the file manager open the file's **Properties** and
    tick **Executable as Program** (the wording differs between desktops), or
    in a terminal run `chmod +x Mapper-for-iGPSPORT-*.AppImage`.
 3. Open the file.
 
-To remove it, delete the file. When a new version is out, Mapper tells you and
-opens the download page: download the new file and use it in place of the old
-one.
+To remove it, delete the file. When a new version is out, Mapper tells you:
+press **Update** and it downloads the new file, puts it in place of the old
+one and starts it. Keep the file in a folder of your own, such as your home
+folder: where Mapper may not change files, it cannot replace itself and opens
+the download page instead.
 
 The Linux version passes automatic checks on Ubuntu, Debian, Fedora, Arch and
 openSUSE, including a full install onto a practice disk, but it has not been
