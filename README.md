@@ -16,7 +16,7 @@ Version 0.8.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/r
 | **Mac** | [Mapper-for-iGPSPORT-0.8.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/Mapper-for-iGPSPORT-0.8.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
 | **Windows** | [Mapper-for-iGPSPORT-0.8.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/Mapper-for-iGPSPORT-0.8.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
 | **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
-| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/mapper-igpsport.flatpakref) | a system with Flatpak; 64-bit Intel or AMD |
+| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
 
 How to install it on each system is described [below](#install).
 
@@ -98,9 +98,15 @@ To remove it, use **Settings → Apps → Installed apps**.
 ### Linux
 
 There are two ways to have Mapper on Linux. It is the same program; they
-differ in how it is installed and updated.
+differ in how it is installed and updated. If you are not sure which to
+take, take the one file (AppImage): it runs on every system and updates
+itself.
 
-**As a Flatpak**, installed and updated by the system:
+**As a Flatpak**, installed and updated by the system. This needs Flatpak in
+the system: Fedora, Linux Mint, Pop!_OS and Steam Deck have it; Ubuntu does
+not, unless you added it yourself. If the file below does not open, your
+system has no Flatpak: take the one file instead, or add Flatpak first. How
+to add it to each system is described at <https://flatpak.org/setup/>.
 
 1. Download `mapper-igpsport.flatpakref` and open it. The software centre
    (Discover, GNOME Software) offers to install Mapper. In a terminal the
