@@ -14,14 +14,14 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.9.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.9.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.10.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.10.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.9.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.9.0/Mapper-for-iGPSPORT-0.9.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.9.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.9.0/Mapper-for-iGPSPORT-0.9.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.9.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
-| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.9.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
+| **Mac** | [Mapper-for-iGPSPORT-0.10.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.10.0/Mapper-for-iGPSPORT-0.10.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.10.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.10.0/Mapper-for-iGPSPORT-0.10.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.10.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.10.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
 
 How to install it on each system is described [below](#install).
 

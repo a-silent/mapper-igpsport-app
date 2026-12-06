@@ -3,6 +3,14 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.10.0 — 2026-12-06
+
+- Linux: **Safely eject** works in the Flatpak and on newer systems with
+  the AppImage. It failed there with "The system did not let the device
+  go", and Mapper could not keep the computer awake during an install:
+  the system's own programs were started with Mapper's libraries and did
+  not start.
+
 ## 0.9.0 — 2026-12-06
 
 - **Licenses** has the texts of the licenses of the libraries Mapper is
