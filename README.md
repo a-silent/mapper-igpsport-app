@@ -7,10 +7,12 @@ keeps them up to date.
 
 Website: <https://mapper-igpsport.asilent.dev>
 
-**Why Mapper exists.** Maps copied to an iGPSPORT device from a Mac often do
-not work: the device does not show them. People with a Mac had to find a
-Windows PC just to put maps on a BSC500. Mapper writes the files in a way
-the device reads correctly, so a Mac is enough.
+**Maps not showing on your iGPSPORT after you copied them from a Mac?** It
+is a known problem: maps copied to a BSC500, a BSC300 or another iGPSPORT
+device from a Mac often do not work, and the device does not show them.
+iGPSPORT itself warns that map files downloaded on a Mac or on Linux may be
+corrupted, and tells people to use a Windows PC. Mapper writes the files in a
+way the device reads correctly, so a Mac or a Linux PC is enough.
 
 It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
