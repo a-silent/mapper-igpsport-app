@@ -5,6 +5,8 @@
 An app for Mac, Windows and Linux that puts maps on iGPSPORT bike computers and
 keeps them up to date.
 
+Website: <https://mapper-igpsport.asilent.dev>
+
 **Why Mapper exists.** Maps copied to an iGPSPORT device from a Mac often do
 not work: the device does not show them. People with a Mac had to find a
 Windows PC just to put maps on a BSC500. Mapper writes the files in a way
@@ -62,7 +64,6 @@ The recording uses a made-up device; the install in it is acted out.
 | BSC300 | V1 | Tested on a real device, on Linux |
 | BSC300T, iGS630 | V1 | Not tested |
 | BiNavi Ultra | V4 | Not supported yet |
-| iGS620 | | Not supported yet |
 
 "Maps" is the version of the maps iGPSPORT publishes for the model: models
 with the same version get the very same map files. "Not tested" means Mapper
