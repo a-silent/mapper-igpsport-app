@@ -5,27 +5,31 @@
 An app for Mac, Windows and Linux that puts maps on iGPSPORT bike computers and
 keeps them up to date.
 
+**Why Mapper exists.** Maps copied to an iGPSPORT device from a Mac often do
+not work: the device does not show them. People with a Mac had to find a
+Windows PC just to put maps on a BSC500. Mapper writes the files in a way
+the device reads correctly, so a Mac is enough.
+
 It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.8.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.8.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.9.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.9.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.8.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/Mapper-for-iGPSPORT-0.8.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.8.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/Mapper-for-iGPSPORT-0.8.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
-| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.8.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
+| **Mac** | [Mapper-for-iGPSPORT-0.9.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.9.0/Mapper-for-iGPSPORT-0.9.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.9.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.9.0/Mapper-for-iGPSPORT-0.9.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.9.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.9.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
 
 How to install it on each system is described [below](#install).
 
 ## Why
 
 iGPSPORT publishes maps for its devices as archives you unpack and copy by
-hand. On a Mac the copied maps often do not show up on the device, and on any
-computer it is hard to tell which version you have. Mapper does the whole job
-for you and writes the files in a way the device reads correctly.
+hand. On any computer it is hard to tell which version you have. Mapper does
+the whole job for you.
 
 ## How it looks
 
@@ -50,16 +54,20 @@ The recording uses a made-up device; the install in it is acted out.
 
 ## Devices
 
-| Device | Status |
-| --- | --- |
-| BSC500 | Tested on a real device |
-| BiNavi, BiNavi Air, iGS800 | Same maps as BSC500, not tested |
-| iGS630S | Not tested |
-| BSC300, BSC300T, iGS630 | Not tested |
-| BiNavi Ultra, iGS620 | Not supported yet |
+| Device | Maps | Status |
+| --- | --- | --- |
+| BSC500 | V3 | Tested on a real device, on Mac and Windows |
+| BiNavi, BiNavi Air, iGS800 | V3 | Not tested |
+| iGS630S | V2 | Not tested |
+| BSC300 | V1 | Tested on a real device, on Linux |
+| BSC300T, iGS630 | V1 | Not tested |
+| BiNavi Ultra | V4 | Not supported yet |
+| iGS620 | | Not supported yet |
 
-"Not tested" means Mapper knows the map format of the model, but nobody has
-tried it on a real device yet. Check the first map you install.
+"Maps" is the version of the maps iGPSPORT publishes for the model: models
+with the same version get the very same map files. "Not tested" means Mapper
+knows the map format of the model, but nobody has tried it on a real device
+yet. Check the first map you install.
 
 ## Requirements
 
@@ -93,7 +101,8 @@ The app is signed and notarized by Apple, so it opens without warnings.
    an administrator.
 4. Open **Mapper for iGPSPORT** from the Start menu.
 
-To remove it, use **Settings → Apps → Installed apps**.
+To remove it, use **Settings → Apps → Installed apps** (on Windows 10:
+**Settings → Apps → Apps & features**).
 
 ### Linux
 
@@ -134,8 +143,8 @@ folder: where Mapper may not change files, it cannot replace itself and opens
 the download page instead.
 
 The Linux version passes automatic checks on Ubuntu, Debian, Fedora, Arch and
-openSUSE, including a full install onto a practice disk, but it has not been
-tried with a real device yet. Check the first map you install.
+openSUSE, including a full install onto a practice disk, and has been tried
+with a real device, a BSC300.
 
 ## Use
 
@@ -182,6 +191,34 @@ asking. It holds:
 - the name of the map that was being installed and the step it stopped at;
 - the name and size of a map file on the device that could not be read.
 
+Counts are sent on their own too, and they are not errors: they show how
+Mapper is used and where it fails, so that it can be made better. Mapper
+counts for its author:
+
+- that it was opened; once a day and once a month that this copy is in use;
+  once that it is new on this computer; that it is a newer version than the
+  last time;
+- which device was connected: its model, hardware and firmware version,
+  which kind of maps it uses, how many maps are on it, the size of its
+  storage and how full it is, and the names of the folders inside its
+  `iGPSPORT` folder (folders only, no files, and nothing from inside the
+  folders of rides); that a device was not recognised or could not be read;
+- that a map was installed, or was not and at which step, with the name of
+  the map; that an install was cancelled or the device was disconnected
+  during it. This is how untested models become tested;
+- how fast maps were downloaded, how fast the device was written and read
+  back, and how long an install took;
+- that a map was deleted or switched to another version, that the device
+  was ejected or could not be, that the map list could not be loaded, that
+  you sent a full report;
+- that Mapper could not update itself.
+
+Each count also holds the version of Mapper, your operating system, the kind
+of processor and which Mapper it was (Mac, Windows, Linux AppImage or Linux
+Flatpak). A count has no number of yours in it: it cannot tell one person or
+one copy from another. To count a copy once a day, Mapper keeps the date of
+the last count on your computer.
+
 The window of an error also has the button **Send report and close**. Only
 if you press it, a full report is sent. On top of the above it holds:
 
@@ -198,7 +235,7 @@ report.
 
 Reports are received and stored by [Sentry](https://sentry.io), an error
 reporting service, on servers in the United States. Nothing else is
-collected: no usage statistics, no advertising, no tracking.
+collected: no advertising, no tracking.
 
 ## Terms
 

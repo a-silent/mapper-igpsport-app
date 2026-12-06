@@ -3,6 +3,48 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.9.0 — 2026-12-06
+
+- **Licenses** has the texts of the licenses of the libraries Mapper is
+  built with that were still missing there.
+- Texts: one word for one thing ("the iGPSPORT website", "Checking the
+  written files", "Safely eject"), megabytes where bytes were shown, and a
+  plain reason with what to do next where a raw system error was shown.
+- Hints are readable in the dark look.
+- Linux Flatpak: the windows no longer say that Mapper keeps the computer
+  awake or checks for its own updates, which it does not do there.
+- The notes of a new version in the update window are shown as plain text,
+  without the marks used to write them.
+- A report you send no longer carries, in the install journal, the name of
+  the device's disk from an earlier run or the name of your home folder.
+- The list of third-party software matches what Mapper is built with.
+- Mac: **Safely eject** gives up after a minute and says what to do,
+  where it could wait for the system without end.
+- Mapper no longer stays on "Finding out the device model" when the
+  connection breaks while the list of models is loading.
+- Windows: a virus scanner still reading a downloaded map no longer makes
+  Mapper call maps that were installed failed.
+- A map whose download turns out damaged half-way through writing no longer
+  leaves the device with half a map and no mark: the previous version is put
+  back.
+- Updating a map keeps the whole previous version. A file that was the
+  same in both versions (the contours, as a rule) used to stay out of the
+  kept version, so switching back gave a map without it, and **Cancel**
+  during such an update could not put the previous version back.
+- Kept versions of maps that have no date in their file names no longer take
+  each other's place on the device.
+- Deleting a version says so when the device did not let it be deleted.
+- Mapper now counts for its author how it is used and where it fails: that
+  it was opened or updated, which device model was connected and which
+  folders its `iGPSPORT` folder has, that a map was
+  installed or not, how fast the device was written, that it was ejected,
+  and the like. With each count go the version of Mapper and the kind of
+  system (Mac, Windows, Linux AppImage or Flatpak). Nothing that tells who
+  you are or one copy from another. The notice at start-up, **About** and
+  the README say what is counted.
+- BSC300 is now a tested model: a map install was tried on a real one, on
+  Linux. The mark "Not tested on this model" no longer shows for it.
+
 ## 0.8.0 — 2026-12-06
 
 - Linux: Mapper can now be installed as a Flatpak. The system's software
