@@ -3,6 +3,42 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.11.0 — 2026-12-08
+
+- Windows: what is new in an update can be read with the dark theme of
+  Windows too. It was black letters on a dark background.
+- When the `Maps` or `Router` folder is missing on the device, Mapper makes
+  it and goes on with the install. Before, the install stopped with "the
+  device has no iGPSPORT/Router folder".
+- A map the device came with is no longer marked with a red **!** as
+  incomplete when it is whole. Its file is built a little differently from
+  the ones on the site, and Mapper took that for damage.
+- **Safely eject**: when the system does not let the device go, Mapper asks
+  twice more over a few seconds before it tells you. What holds a device
+  open often lets go by itself in a moment.
+- **Cancel**, deleting a map and switching its version no longer wait for
+  what other programs are writing. Mapper now makes sure only its own
+  changes have reached the device; before, it asked the system to finish
+  all writing to every disk, and that could take very long.
+- The bar of used room on the device turns yellow when a large map of your
+  model may no longer fit, and red when a usual one does not; a **!** sign
+  appears under it. Click the bar, the sign or the line beside it to read
+  what it means. The measure is the list of maps the
+  site offers for the model, so it is megabytes on one device and gigabytes
+  on another.
+- After a map is updated and checked, Mapper asks whether to remove the
+  previous version and says how much room it takes. Until now it was always
+  kept, and devices filled up. **Keep** is the answer of Enter and of Esc.
+- Mac: installs are no longer many times slower when Spotlight, the search
+  of macOS, is indexing the device. A 60 MB map could take two hours instead
+  of four minutes, and **Cancel** could wait half an hour. When a device is
+  connected, Mapper now tells Spotlight to leave it alone: it puts an empty
+  file named `.metadata_never_index` on the device and, if Spotlight is
+  already at work, reconnects the device, which takes a few seconds.
+- When the device does not answer at the start of an install, Mapper says
+  so and tells you to plug it in again. It used to say that the device has
+  no `iGPSPORT/Router` folder, also when the folder was there.
+
 ## 0.10.0 — 2026-12-06
 
 - Linux: **Safely eject** works in the Flatpak and on newer systems with

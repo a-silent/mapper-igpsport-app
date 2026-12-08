@@ -18,14 +18,14 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.10.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.10.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.11.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.11.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.10.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.10.0/Mapper-for-iGPSPORT-0.10.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.10.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.10.0/Mapper-for-iGPSPORT-0.10.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.10.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
-| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.10.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
+| **Mac** | [Mapper-for-iGPSPORT-0.11.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.11.0/Mapper-for-iGPSPORT-0.11.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.11.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.11.0/Mapper-for-iGPSPORT-0.11.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.11.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.11.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
 
 How to install it on each system is described [below](#install).
 
@@ -51,7 +51,7 @@ The recording uses a made-up device; the install in it is acted out.
 - Installs several maps in one go and tells you beforehand how long it will
   take.
 - Keeps the previous version of a map when you update, so you can switch
-  back.
+  back, and asks after the update whether to remove it to make room.
 - Cancel puts the device back the way it was.
 - Updates itself: it tells you when a new version is out and installs it in
   one click.
@@ -171,8 +171,14 @@ with a real device, a BSC300.
   Mapper does not contain or redistribute them.
 - If an install fails, the map gets a red mark and the reason is shown under
   **Details**. Press **Retry**, switch to a kept version, or delete it.
-- Older versions kept on the device take space. Delete the ones you do not
-  need with **Delete**.
+- Older versions kept on the device take space. After an update Mapper asks
+  whether to remove the version it has just put aside; any other you do not
+  need goes with **Delete**.
+- On a Mac, Mapper puts an empty file named `.metadata_never_index` in the
+  top folder of the device when it is connected. It tells Spotlight, the
+  search of macOS, not to build its index on the device. While that index is
+  being written, an install is many times slower. The device does not use
+  this file, and you can delete it.
 
 ## Problems and feedback
 
@@ -192,35 +198,50 @@ asking. It holds:
 - the model, hardware and firmware version of the connected device, and
   which kind of maps it uses;
 - the name of the map that was being installed and the step it stopped at;
-- the name and size of a map file on the device that could not be read.
+- the name and size of a map file on the device that could not be read;
+- how the device is at that moment: whether it answers, how much room is
+  free on it, and the names of the folders inside its `iGPSPORT` folder;
+- the last steps Mapper noted about its own work: which maps it was
+  installing, their sizes and how far each one got;
+- which programs had the device open, when it could not be ejected.
 
 Counts are sent on their own too, and they are not errors: they show how
 Mapper is used and where it fails, so that it can be made better. Mapper
 counts for its author:
 
-- that it was opened; once a day and once a month that this copy is in use;
-  once that it is new on this computer; that it is a newer version than the
-  last time;
+- that it was opened; once a day, once a week and once a month that this
+  copy is in use; once that it is new on this computer; that it is a newer
+  version than the last time; with each of these, the language of your
+  system and how long the copy has been in use (its first day, week or
+  month, or longer);
 - which device was connected: its model, hardware and firmware version,
   which kind of maps it uses, how many maps are on it, the size of its
   storage and how full it is, and the names of the folders inside its
   `iGPSPORT` folder (folders only, no files, and nothing from inside the
   folders of rides); that a device was not recognised or could not be read;
-- that a map was installed, or was not and at which step, with the name of
-  the map; that an install was cancelled or the device was disconnected
-  during it. This is how untested models become tested;
+  that it was disconnected or plugged in again; on a Mac, that Spotlight
+  was told to leave the device alone;
+- that you opened the list of maps or the plan of an install, and whether
+  you went on with it;
+- that Mapper asked whether to remove the previous version of a map, and
+  whether you removed it or kept it;
+- that the install of a map was started, that it was finished, or that it
+  was not and at which step, with the name and the size of the map and the
+  room free on the device; that an install was cancelled or the device was
+  disconnected during it. This is how untested models become tested;
 - how fast maps were downloaded, how fast the device was written and read
-  back, and how long an install took;
+  back, and how long an install took; that a device was written far
+  slower than usual, with which programs had it open at that moment;
 - that a map was deleted or switched to another version, that the device
-  was ejected or could not be, that the map list could not be loaded, that
-  you sent a full report;
+  was ejected or could not be and which programs had it open, that the map
+  list could not be loaded, that you sent a full report;
 - that Mapper could not update itself.
 
-Each count also holds the version of Mapper, your operating system, the kind
-of processor and which Mapper it was (Mac, Windows, Linux AppImage or Linux
-Flatpak). A count has no number of yours in it: it cannot tell one person or
-one copy from another. To count a copy once a day, Mapper keeps the date of
-the last count on your computer.
+Each count and each report also holds the version of Mapper, your operating
+system, the kind of processor and which Mapper it was (Mac, Windows, Linux
+AppImage or Linux Flatpak). To count a copy once a day, Mapper keeps the
+date of the last count and the day of its first start on your computer.
+No number that tells one copy from another is made or sent.
 
 The window of an error also has the button **Send report and close**. Only
 if you press it, a full report is sent. On top of the above it holds:
@@ -234,7 +255,10 @@ if you press it, a full report is sent. On top of the above it holds:
 No report holds your name, the name of your computer, your user folder,
 the name you gave to the disk of the device, its serial number, or what is
 inside any file of yours. Mapper does not put your network address into a
-report.
+report. Sentry, like any service on the internet, sees the address a report
+comes from; it tells the country and the city from it and does not keep
+the address. That is how the author sees in which countries and cities
+Mapper is used.
 
 Reports are received and stored by [Sentry](https://sentry.io), an error
 reporting service, on servers in the United States. Nothing else is
