@@ -18,14 +18,14 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.11.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.11.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.12.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.12.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.11.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.11.0/Mapper-for-iGPSPORT-0.11.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.11.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.11.0/Mapper-for-iGPSPORT-0.11.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.11.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
-| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.11.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
+| **Mac** | [Mapper-for-iGPSPORT-0.12.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.12.0/Mapper-for-iGPSPORT-0.12.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.12.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.12.0/Mapper-for-iGPSPORT-0.12.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.12.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.12.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
 
 How to install it on each system is described [below](#install).
 
@@ -58,19 +58,16 @@ The recording uses a made-up device; the install in it is acted out.
 
 ## Devices
 
-| Device | Maps | Status |
-| --- | --- | --- |
-| BSC500 | V3 | Tested on a real device, on Mac and Windows |
-| BiNavi, BiNavi Air, iGS800 | V3 | Not tested |
-| iGS630S | V2 | Not tested |
-| BSC300 | V1 | Tested on a real device, on Linux |
-| BSC300T, iGS630 | V1 | Not tested |
-| BiNavi Ultra | V4 | Not supported yet |
+| Device | Maps |
+| --- | --- |
+| BSC500, BiNavi, BiNavi Air, iGS800 | V3 |
+| iGS630S | V2 |
+| BSC300, BSC300T, iGS630 | V1 |
+| BiNavi Ultra | V4 |
 
 "Maps" is the version of the maps iGPSPORT publishes for the model: models
-with the same version get the very same map files. "Not tested" means Mapper
-knows the map format of the model, but nobody has tried it on a real device
-yet. Check the first map you install.
+with the same version get the very same map files. Check the first map you
+install.
 
 ## Requirements
 
@@ -228,7 +225,7 @@ counts for its author:
 - that the install of a map was started, that it was finished, or that it
   was not and at which step, with the name and the size of the map and the
   room free on the device; that an install was cancelled or the device was
-  disconnected during it. This is how untested models become tested;
+  disconnected during it;
 - how fast maps were downloaded, how fast the device was written and read
   back, and how long an install took; that a device was written far
   slower than usual, with which programs had it open at that moment;
@@ -242,6 +239,11 @@ system, the kind of processor and which Mapper it was (Mac, Windows, Linux
 AppImage or Linux Flatpak). To count a copy once a day, Mapper keeps the
 date of the last count and the day of its first start on your computer.
 No number that tells one copy from another is made or sent.
+
+The first time a device with maps of version V4 (BiNavi Ultra) is connected,
+Mapper also sends, once, the names and sizes of the folders and files on it.
+Rides and routes are only counted, never named, and map tiles are counted by
+folder.
 
 The window of an error also has the button **Send report and close**. Only
 if you press it, a full report is sent. On top of the above it holds:

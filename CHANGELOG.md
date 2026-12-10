@@ -3,6 +3,27 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.12.0 — 2026-12-10
+
+- **BiNavi Ultra**: its maps can now be installed, updated and deleted. They
+  are of a new kind: a country is many small files, and neighbouring
+  countries share some of them. Deleting a map leaves the files that other
+  maps on the device use. The device holds one version of a map: an update
+  takes the place of the current one. Before the first change Mapper asks
+  you to back up the device.
+- The largest maps (over 4 GB to download) could not be checked before an
+  install. Now they can.
+- Some older maps could not be downloaded: Albania, Croatia, Serbia, Norway
+  and about ten more in the lists of BSC300, BSC300T, iGS630 and iGS630S.
+  The site gives their addresses in a form its own server does not answer
+  to; Mapper now puts them right. Most of them come as a single map file
+  and not as an archive: Mapper installs these too.
+- **Add maps**: a map the site gives another map's file for is marked
+  "not available" and cannot be chosen. New Caledonia had the file of
+  Andorra, and Mapper installed Andorra under its name.
+- **Before you start** and **About**: the whole text now fits; its last line
+  was cut off.
+
 ## 0.11.0 — 2026-12-08
 
 - Windows: what is new in an update can be read with the dark theme of
