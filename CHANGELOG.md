@@ -3,6 +3,15 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.13.0 — 2026-12-11
+
+- A map was sometimes marked "Incomplete: … size differs from the header"
+  when it was whole: a few files on the iGPSPORT site name a wrong size
+  inside themselves (seen in Finland). A file that Mapper has checked against
+  the site is no longer marked.
+- Six more maps for the BSC300, BSC300T and iGS630 now install: Azerbaijan,
+  Georgia, Benin, Morocco, Bermuda and ES3500 (a part of Spain).
+
 ## 0.12.0 — 2026-12-10
 
 - **BiNavi Ultra**: its maps can now be installed, updated and deleted. They
