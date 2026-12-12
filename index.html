@@ -95,6 +95,9 @@ ul.features { list-style: none; margin: 0; padding: 0; display: grid; grid-templ
 ul.features li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); }
 .demo video, .demo img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: var(--shadow-picture); }
 .note { color: var(--soft); font-size: 15px; margin: 12px 0 0; }
+.film { display: block; position: relative; aspect-ratio: 16 / 9; margin: 0 0 18px; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-picture); background: #0f2a6b; }
+.film img, .film iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.film:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 .table { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -189,6 +192,10 @@ footer p { margin: 0 0 8px; }
 
 <section>
   <h2>How to install maps on a BSC500, BSC300 or another iGPSPORT</h2>
+  <!-- The picture is ours; YouTube is asked for the video only after a click. Without scripts the link opens YouTube. -->
+  <a class="film" id="film" href="https://youtu.be/oaRcPUbQd1Y" data-video="oaRcPUbQd1Y">
+    <img src="media/how-to.jpg" width="1280" height="720" loading="lazy" alt="Play the video: how to update the maps on an iGPSPORT bike computer with Mapper, 2 minutes">
+  </a>
   <div class="card">
     <ol class="steps">
       <li><strong>Back up the device first.</strong> Connect it, and copy everything on it to a folder on your computer.</li>
@@ -218,6 +225,22 @@ footer p { margin: 0 0 8px; }
 </footer>
 </div>
 <script>
+(function () {
+  var film = document.getElementById("film");
+  film.addEventListener("click", function (event) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.button) return;  // a new tab was asked for
+    event.preventDefault();
+    var frame = document.createElement("iframe");
+    frame.src = "https://www.youtube-nocookie.com/embed/" + film.dataset.video + "?autoplay=1&rel=0";
+    frame.title = "How to update the maps on an iGPSPORT bike computer with Mapper";
+    frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    frame.allowFullscreen = true;
+    var box = document.createElement("div");
+    box.className = "film";
+    box.appendChild(frame);
+    film.replaceWith(box);
+  });
+})();
 (function () {
   var button = document.getElementById("theme"), root = document.documentElement;
   var system = window.matchMedia("(prefers-color-scheme: dark)");
