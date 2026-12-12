@@ -148,6 +148,8 @@ with a real device, a BSC300.
 
 ## Use
 
+[![Play the video: how to update the maps on an iGPSPORT bike computer with Mapper, 2 minutes](docs/media/how-to.jpg)](https://youtu.be/oaRcPUbQd1Y)
+
 1. **Back up the device first.** Connect it, and copy everything on it to a
    folder on your computer. Mapper does not make a backup for you.
 2. Open Mapper and connect the device with the cable. On a Mac, the first
