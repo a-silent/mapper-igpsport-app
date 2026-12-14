@@ -3,6 +3,13 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.14.0 — 2026-12-15
+
+- A whole map could still be marked "Incomplete" when its file names a wrong
+  size inside itself and Mapper did not install it. Now Mapper marks a file
+  in two cases: it wrote the file itself and the file has changed since, or
+  the iGPSPORT site gives a file of this name with another size.
+
 ## 0.13.0 — 2026-12-11
 
 - A map was sometimes marked "Incomplete: … size differs from the header"
