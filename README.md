@@ -1,5 +1,8 @@
 # Mapper for iGPSPORT
 
+[![Website](https://img.shields.io/badge/Website-mapper--igpsport.asilent.dev-2563eb)](https://mapper-igpsport.asilent.dev)
+[![Videos on YouTube](https://img.shields.io/badge/YouTube-videos-ff0000?logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLD8aJQeQK4bw)
+
 ![Mapper for iGPSPORT: puts maps on iGPSPORT bike computers and keeps them up to date](docs/media/social-preview.png)
 
 An app for Mac, Windows and Linux that puts maps on iGPSPORT bike computers and
@@ -148,7 +151,10 @@ with a real device, a BSC300.
 
 ## Use
 
-[![Play the video: how to update the maps on an iGPSPORT bike computer with Mapper, 2 minutes](docs/media/how-to.jpg)](https://youtu.be/oaRcPUbQd1Y)
+[![Play the video: how to update the maps on an iGPSPORT bike computer with Mapper, 1 minute](docs/media/how-to.jpg)](https://youtu.be/svJByfapzco)
+
+More videos: the [full 2-minute guide](https://youtu.be/oaRcPUbQd1Y) and the
+[playlist on YouTube](https://www.youtube.com/playlist?list=PLD8aJQeQK4bw).
 
 1. **Back up the device first.** Connect it, and copy everything on it to a
    folder on your computer. Mapper does not make a backup for you.
