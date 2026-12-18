@@ -21,14 +21,14 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.14.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.14.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.15.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.15.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.14.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.14.0/Mapper-for-iGPSPORT-0.14.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.14.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.14.0/Mapper-for-iGPSPORT-0.14.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.14.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
-| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.14.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
+| **Mac** | [Mapper-for-iGPSPORT-0.15.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.15.0/Mapper-for-iGPSPORT-0.15.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.15.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.15.0/Mapper-for-iGPSPORT-0.15.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.15.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.15.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
 
 How to install it on each system is described [below](#install).
 
@@ -226,20 +226,26 @@ counts for its author:
   folders of rides); that a device was not recognised or could not be read;
   that it was disconnected or plugged in again; on a Mac, that Spotlight
   was told to leave the device alone;
+- that no device was found in 15 seconds of looking; and, when you
+  pressed **Search again** and it did not help, how many removable disks
+  your computer sees, how many of them have the file and the folder Mapper
+  knows a device by, and how many could not be read. Numbers only: no
+  names of disks, folders or files;
 - that you opened the list of maps or the plan of an install, and whether
   you went on with it;
 - that Mapper asked whether to remove the previous version of a map, and
   whether you removed it or kept it;
 - that the install of a map was started, that it was finished, or that it
   was not and at which step, with the name and the size of the map and the
-  room free on the device; that an install was cancelled or the device was
-  disconnected during it;
+  room free on the device; how many files of the map were on the device
+  already; that an install was cancelled or the device was disconnected
+  during it;
 - how fast maps were downloaded, how fast the device was written and read
   back, and how long an install took; that a device was written far
   slower than usual, with which programs had it open at that moment;
-- that a map was deleted or switched to another version, that the device
-  was ejected or could not be and which programs had it open, that the map
-  list could not be loaded, that you sent a full report;
+- that a map was deleted, and which one, or switched to another version,
+  that the device was ejected or could not be and which programs had it
+  open, that the map list could not be loaded, that you sent a full report;
 - that Mapper offered you a new version of itself, and whether you
   installed it, skipped it or put it off; that Mapper could not update
   itself.
@@ -263,6 +269,12 @@ if you press it, a full report is sent. On top of the above it holds:
 - the names and sizes of the folders and files on the device, its size and
   how much room is free on it. Rides and routes are only counted, never
   named.
+
+When Mapper cannot find your device, its first page asks which model your
+bike computer is and has the button **Send report**. That report holds the
+model you chose, the same numbers of removable disks as above, the version
+of Mapper and of your system, and nothing else. It is sent only when you
+press the button.
 
 No report holds your name, the name of your computer, your user folder,
 the name you gave to the disk of the device, its serial number, or what is

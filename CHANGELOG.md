@@ -3,6 +3,22 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.15.0 — 2026-12-18
+
+- An install could stop with "content on the device differs from the
+  archive" when the file on the device was right: the device had been read
+  wrongly (seen once, on a file of 1.2 GB). Now Mapper reads such a file
+  once more before it calls the map failed. You see it as the step
+  "Checking a file once more".
+- When no device is found in 15 seconds, the first page gets the button
+  **Search again**; a thin bar shows how much of that time has passed. If
+  pressing it does not help either, Mapper says what to check
+  and asks which model your bike computer is: you choose it from a list
+  and press **Send report**. The link "Device not showing up?" is gone:
+  its advice is now on the page itself.
+- **BiNavi** and **BiNavi Air** are now among the devices Mapper was tried
+  on: a map was installed on each and checked against the site's archive.
+
 ## 0.14.0 — 2026-12-15
 
 - A whole map could still be marked "Incomplete" when its file names a wrong
