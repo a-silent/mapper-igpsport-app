@@ -3,6 +3,17 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.17.0 — 2026-12-28
+
+- After **Eject**, a device left on the cable comes back as a disk a few
+  seconds later, and Mapper opened it under the window that still said
+  "You can unplug the cable". That window now closes when the device is
+  back.
+- Mapper no longer ejects a device by itself after 3 minutes with nothing
+  going on (new in 0.16.0). A device that stays on the cable comes back
+  as a disk a few seconds after it is ejected, so Mapper ejected it
+  again and again. A device is ejected only when you press **Eject**.
+
 ## 0.16.0 — 2026-12-28
 
 - The About window is new: short, with links to the website of Mapper, to
