@@ -3,6 +3,59 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.16.0 — 2026-12-28
+
+- The About window is new: short, with links to the website of Mapper, to
+  the videos on YouTube and to the project page on GitHub. "Problems and
+  feedback" is now named "Report an issue". The long text about privacy
+  and risk is one step away, under "Privacy and terms".
+- After a search that did not help, the question "Which bike computer do
+  you have?" lost its last word. It has a line of its own now.
+- The first screen told you to turn the bike computer **on**, and the
+  advice shown when no device is found said to turn it on again. That
+  was wrong: the device shows up as a disk only when it is **off** and
+  the cable is plugged in. Both texts now say to turn it off. This is
+  the likely cause of some "Mapper cannot find the device" reports.
+- Mapper did not start on Windows when `AppData\Local` already had a file
+  named `mapper` where Mapper keeps its downloads (seen once). Now Mapper
+  keeps them among the system's temporary files in that case.
+- When the iGPSPORT website lists a map and does not give its download
+  (seen on BSC300T), Mapper said "no connection to the iGPSPORT website"
+  and installed none of the chosen maps. Now it names the map, says that
+  it is not on the website now, and installs the other maps.
+- The report "Mapper cannot find the device" now also says why a disk
+  could not be read (the kind of the system's error and its number, no
+  name of a disk), for each disk your computer sees and Mapper cannot
+  open.
+- A device that waited a long time for a large map to download could
+  leave the computer before the map came, and the install failed with
+  "the device has no iGPSPORT/Maps folder" (seen on a BSC500 after a
+  download of 40 minutes). Mapper now gives the device a small write
+  every half a minute while the map downloads, the way it already does
+  while it checks the written files.
+- A device left connected with nothing going on may disconnect by
+  itself, which is not a safe way to go. After 3 minutes in which nothing
+  happens in Mapper, it now asks "Eject the device?" and counts 30
+  seconds: **Keep connected** stops the count, and with no answer Mapper
+  ejects the device safely and says so. This is not done while maps are
+  installed.
+- If you were away when an install ended and never closed the window
+  that says how it went (the device was ejected meanwhile, or the
+  computer restarted), Mapper tells you the next time you connect the
+  same device: which maps were installed and which were not, and it asks
+  again about the previous versions kept on it. It tells only what is
+  still so: a map removed or changed since, on this or another
+  computer, is left out.
+- On a Mac, a device connected for the first time could still be
+  indexed by Spotlight a few minutes later, and a map was then written
+  at a few kilobytes a second (seen once: 6 KB/s). Mapper marks the
+  device as not to be indexed, and the mark works only from the next
+  mount: now a device marked for the first time is always unmounted and
+  mounted again at once, which takes about five seconds.
+- "Remove previous version" pressed after the device had left removed
+  nothing and said nothing. Now Mapper says that nothing was removed and
+  asks again when the device is connected.
+
 ## 0.15.0 — 2026-12-18
 
 - An install could stop with "content on the device differs from the
