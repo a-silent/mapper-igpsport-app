@@ -3,6 +3,18 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.18.0 — 2026-12-28
+
+- Mapper did not find a BiNavi Ultra at all: it looked for the file
+  `Device.bin` at the top of the device, and a BiNavi Ultra has none
+  there. Now a disk that has the iGPSPORT folder and no such file is
+  searched for it for a moment, and if the file is nowhere, Mapper asks:
+  it names the disk and its size and lets you choose the model, with
+  BiNavi Ultra chosen already when the disk looks like one. **Not my
+  device** leaves the disk alone until it is plugged in again. Nothing is
+  written to such a disk before you answer. The firmware of a device
+  found this way is shown as "not known".
+
 ## 0.17.0 — 2026-12-28
 
 - After **Eject**, a device left on the cable comes back as a disk a few
