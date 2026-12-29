@@ -21,14 +21,14 @@ It is an unofficial tool: not made, endorsed or supported by iGPSPORT.
 
 ## Download
 
-Version 0.18.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.18.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
+Version 0.19.0 · [what is new](https://github.com/a-silent/mapper-igpsport-app/releases/tag/v0.19.0) · [all versions](https://github.com/a-silent/mapper-igpsport-app/releases)
 
 | System | File | Needs |
 | --- | --- | --- |
-| **Mac** | [Mapper-for-iGPSPORT-0.18.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.18.0/Mapper-for-iGPSPORT-0.18.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
-| **Windows** | [Mapper-for-iGPSPORT-0.18.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.18.0/Mapper-for-iGPSPORT-0.18.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
-| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.18.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
-| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.18.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
+| **Mac** | [Mapper-for-iGPSPORT-0.19.0-macOS.dmg](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.19.0/Mapper-for-iGPSPORT-0.19.0-macOS.dmg) | macOS 14 or newer, Apple Silicon and Intel |
+| **Windows** | [Mapper-for-iGPSPORT-0.19.0-Windows-Setup.exe](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.19.0/Mapper-for-iGPSPORT-0.19.0-Windows-Setup.exe) | Windows 10 and 11, 64-bit |
+| **Linux** | [Mapper-for-iGPSPORT-Linux-x86_64.AppImage](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.19.0/Mapper-for-iGPSPORT-Linux-x86_64.AppImage) | Ubuntu 22.04, Debian 12, Fedora 36 or newer; 64-bit Intel or AMD |
+| **Linux, as a Flatpak** | [mapper-igpsport.flatpakref](https://github.com/a-silent/mapper-igpsport-app/releases/download/v0.19.0/mapper-igpsport.flatpakref) | a system with Flatpak: Fedora, Linux Mint, Pop!_OS, Steam Deck. On Ubuntu take the AppImage |
 
 How to install it on each system is described [below](#install).
 
@@ -268,7 +268,16 @@ if you press it, a full report is sent. On top of the above it holds:
   and the last things Mapper noted about its own work;
 - the names and sizes of the folders and files on the device, its size and
   how much room is free on it. Rides and routes are only counted, never
-  named.
+  named;
+- from the log the device keeps of itself, only the lines about its
+  battery, its charging, its start and its switching off, and its firmware
+  version. Nothing else of that log is sent: not the sensors, not the phone,
+  not what the GPS said;
+- on a Mac, how the device is connected (straight or through a hub, at what
+  speed, and the product name of what is plugged in beside it), whether the
+  screen is locked, and the times of the last six hours when a disk came or
+  went, the screen was locked or went dark, and the Mac slept or woke. That
+  is how the author can tell why a device left in the middle of an install.
 
 When Mapper cannot find your device, its first page asks which model your
 bike computer is and has the button **Send report**. That report holds the
@@ -278,7 +287,8 @@ press the button.
 
 No report holds your name, the name of your computer, your user folder,
 the name you gave to the disk of the device, its serial number, or what is
-inside any file of yours. Mapper does not put your network address into a
+inside any file of yours (but for the lines of the device's own log named
+above). Mapper does not put your network address into a
 report. Sentry, like any service on the internet, sees the address a report
 comes from; it tells the country and the city from it and does not keep
 the address. That is how the author sees in which countries and cities

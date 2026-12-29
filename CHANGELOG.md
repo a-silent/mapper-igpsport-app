@@ -3,6 +3,44 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.19.0 — 2026-12-30
+
+- BiNavi Ultra: deleting the map of the United States that came with the
+  device left its three routing files behind, about 9 GB. The device keeps
+  them under names of their own (`S1`, `S2`, `S3`) and does not say whose
+  they are. Mapper now also asks the iGPSPORT website which routing and
+  climbs files belong to a map, and removes them with it.
+- A report sent with **Send report and close** now tells more of why a
+  device left in the middle of an install: the lines of the device's own log
+  about its battery and its switching on and off, and on a Mac how the
+  device is connected and when disks came and went, the screen was locked
+  or dark, and the Mac slept. The window says so above the button, and the
+  README lists it under what a report holds.
+- A report sent with **Send report and close** was lost when Mapper was
+  closed right after: putting it together takes a few seconds. Mapper now
+  waits for it before it leaves, up to 20 seconds.
+- A device that switched itself off in the middle of the check after a long
+  write ("writing to the device failed", with the map already written): one
+  person lost three installs in a row this way. No device was seen to leave
+  while a map is written to it, so during the check Mapper now writes to the
+  device as an install does, a little about every second, into a file of its
+  own that it removes at the end. The check takes about a tenth longer. If
+  the device leaves all the same, the file is removed the next time the
+  device is connected.
+- The question about the previous versions kept after an update now names
+  each of them: the map, its version and its size. Asked about several maps,
+  it has a box by each one, all ticked at first: untick the ones to keep,
+  and **Remove** removes the rest. Until now it said only "the previous
+  versions of 3 maps".
+- "Remove" pressed after the device had left the computer by itself (a
+  window left open for hours) ended in "Could not remove the previous
+  version", and the question never came again. Now Mapper asks the device
+  for something first: if it is gone, Mapper says that nothing was removed
+  and asks again when the device is connected. The same when the device
+  leaves while the files are being removed.
+- A button that cannot be pressed now looks so: a red-lettered button
+  (Remove, Delete) that was switched off looked the same as a live one.
+
 ## 0.18.0 — 2026-12-28
 
 - Mapper did not find a BiNavi Ultra at all: it looked for the file
