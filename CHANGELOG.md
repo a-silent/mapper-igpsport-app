@@ -3,6 +3,50 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.20.0 — 2027-01-01
+
+- BiNavi Ultra: Mapper no longer writes a list of its own for each map into
+  `MapperArchive/installed` on the device. One written by an earlier
+  version is removed when the map is next updated or deleted. It is still
+  written for a map whose archive on the website brings no lists, so that
+  an older neighbouring map does not replace its newer tiles, whatever the
+  device's own lists say of that map.
+- BiNavi Ultra: a map is deleted by what the iGPSPORT website holds for it:
+  only files that an install brings back are removed, and files other maps
+  on the device use stay. A list of the device about the map stays as well
+  when the website's archive brings none of that name. The United States on
+  a device from the factory can be deleted. Until Mapper has read from the
+  website which files the maps on the device share, nothing is deleted, and
+  Mapper says so.
+- BiNavi Ultra: the maps on the device are now told by what the iGPSPORT
+  website holds for each country. A map is on the device when its routing
+  file is. It is up to date when its map and routing files are the
+  website's, has an update when they differ, and is shown as incomplete
+  when some are missing; **Update** makes it whole. The dates in the
+  device's own lists no longer decide it.
+- BiNavi Ultra: the United States are shown on a device that has them from
+  the factory.
+- BiNavi Ultra: what the website's archives hold is read several times
+  faster, and is kept on the computer: an archive is read again only when
+  the website has a new version of it.
+- BiNavi Ultra: a map that was deleted came back in the list and could be
+  deleted again and again. The device has a file of climbs from the factory
+  for some countries (Germany, Poland, Portugal, the United Kingdom, the
+  United States and others) that the iGPSPORT website does not give, and
+  Mapper took that file alone for the map. It no longer does: a map that is
+  shown this way now is gone from the list by itself.
+- BiNavi Ultra: deleting or updating a map no longer removes its climbs when
+  the website does not give them for that country. Mapper deletes only what
+  can be installed again.
+- BiNavi Ultra: an update no longer removes files of the version before that
+  the new version does not name.
+- BiNavi Ultra: the map of China could not be read from the website (its
+  list of files came out empty). It can now.
+- **Reload** asks the website again for what it could not read about a
+  map's archive. Until now that was asked once: a map whose files are the
+  website's went on saying **Update available**, and a BiNavi Ultra showed
+  its maps as its own lists give them, until Mapper was started again.
+
 ## 0.19.0 — 2026-12-30
 
 - BiNavi Ultra: deleting the map of the United States that came with the
