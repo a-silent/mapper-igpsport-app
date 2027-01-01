@@ -3,6 +3,21 @@
 What changed in each version of Mapper for iGPSPORT. Newest first.
 Changes that are not released yet go under a section named `Unreleased`.
 
+## 0.21.0 — 2027-01-02
+
+- A map with a very long name no longer hides the buttons of every map. A
+  BiNavi Ultra comes with a pack of maps the website names with twelve
+  countries, "Belize / Costa Rica / Cuba / …". The name stood in one line,
+  wider than the window, and **Details** and **Delete** of all the maps
+  were past the right edge. A long name now goes on several lines.
+- The same name in the windows on the way of such a map. The plan of an
+  install, the questions before a delete and before a switch of version, and
+  the summary after an install of several maps were as wide as the name, up
+  to wider than the screen. The window of an install or a delete in progress
+  and the question about previous versions cut the name at their edge. In
+  **Add maps** the name ended in "…". Now the name goes on several lines in
+  all of them, and no window is as wide as its name.
+
 ## 0.20.0 — 2027-01-01
 
 - BiNavi Ultra: Mapper no longer writes a list of its own for each map into
